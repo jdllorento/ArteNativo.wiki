@@ -2,4 +2,4 @@
 # Ordenar por mejor valorados (listo)
 # Filtrado por categoría (work in progress)
 # Generación de factura (posiblemente)
-# Seguridad en passwords (encriptación y requisitos)
+# Seguridad en passwords (listo)
