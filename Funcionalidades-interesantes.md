@@ -1,5 +1,5 @@
 # Login diferenciado para usuarios base y usuarios completos (listo)
 # Ordenar por mejor valorados (listo)
-# Filtrado por categoría (work in progress)
+# Filtrado por categoría (listo)
 # Generación de factura (posiblemente)
 # Seguridad en passwords (listo)
