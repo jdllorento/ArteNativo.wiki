@@ -1,7 +1,5 @@
 # Convenciones generales
-  * PEP 8 como estándar de Python
-  * black para formatear el código
-  * isort para ordenar imports
+  * PEP 8 como estándar de Python (autopep8)
 
 # Estructura de directorios
 
