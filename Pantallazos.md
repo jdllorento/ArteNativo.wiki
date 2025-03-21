@@ -1,1 +1,6 @@
-.
+![login](https://github.com/user-attachments/assets/17d2124f-0384-4185-9dba-d77ee6d19cc3)
+![admindashboard](https://github.com/user-attachments/assets/a615b6c1-b836-4244-bbca-5c8f48547e69)
+![formulariocreacion](https://github.com/user-attachments/assets/42109ddf-2b96-4e28-acde-01828ad23c90)
+![productodetalle](https://github.com/user-attachments/assets/2ccd0129-1695-42a2-a9b0-456ca47fa3ef)
+![carrito](https://github.com/user-attachments/assets/bad0c3ef-866f-40a6-b561-6edd400333d1)
+![checkout](https://github.com/user-attachments/assets/fb4572c6-9065-4b86-8f3c-03ddfcd93ab7)
