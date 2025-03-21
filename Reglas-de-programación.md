@@ -1,5 +1,4 @@
 # Reglas Generales
-* Código limpio y formateado con black e isort.
 * Uso de PEP 8 como estándar de codificación.
 * Uso de nombres descriptivos en variables, métodos y clases.
 
