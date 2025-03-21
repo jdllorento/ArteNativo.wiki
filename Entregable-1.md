@@ -10,6 +10,7 @@ El proyecto que se propone consiste en una herramienta del tipo e-commerce desti
 ![image](https://github.com/user-attachments/assets/857c1ba5-0133-4947-8d81-a03ebc600b85))
 
 ## 1.4 Diagrama de arquitectura.
+![image](https://github.com/user-attachments/assets/45f1d796-4056-4717-8edf-dea576f7303b)
 
 ## 1.5 Diagrama de Despliegue.
 ![image](https://github.com/user-attachments/assets/184fe146-c9eb-4977-857e-697284aef1b3)
