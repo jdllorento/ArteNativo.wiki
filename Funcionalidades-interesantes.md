@@ -37,12 +37,20 @@ En la vista de la lista de todos los productos a la venta está la opción de mo
   * products/models.py: Se define el modelo de Category y su relación en Product.
   * products/views.py: Línea 8, en la misma vista, se establecen las opciones del dropdown y se obtiene el seleccionado para mostrar en la template.
 
-# Generación de factura (posiblemente)
+# Generación de factura
+
+Esta funcionalidad se implementa usando la librería reportlab para Python, con la que se sustituye la pantalla de información de la compra luego de pagar y en su lugar se hace un HttpResponse que descarga automáticamente el documento .pdf con la información de los productos y demás.
+
+### Código
+
+  * orders/utils.py: Se importan las dependencias y se define la función de generación del PDF.
+  * orders/views.py: Se hace el response para descargar el documento luego de pagar.
+
 # Seguridad en passwords
 
 Esta funcionalidad es implementada usando la utilidad prefabricada de Django UserCreationForm, la cual viene con amenidades para la creación de usuarios, como validar requisitos de la contraseña, como que no sea muy similar al usuario, longitud mínima, etc. Además, al guardarse este campo en la tabla de la base de datos, se guarda encriptada.
 
-#### Código:
+### Código:
 
   * users/forms.py: Línea 12 en adelante, se declaran los formularios implementando UserCreationForm
 
