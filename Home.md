@@ -15,3 +15,4 @@ El proyecto que se propone consiste en una herramienta del tipo e-commerce desti
   * [Reglas de programación](https://github.com/jdllorento/ArteNativo/wiki/Reglas-de-programaci%C3%B3n)
   * [Funcionalidades interesantes](https://github.com/jdllorento/ArteNativo/wiki/Funcionalidades-interesantes)
   * [Pantallazos](https://github.com/jdllorento/ArteNativo/wiki/Pantallazos)
+  * [Entrega 2](https://github.com/jdllorento/ArteNativo/wiki/Entrega-2)
