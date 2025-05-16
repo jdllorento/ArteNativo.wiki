@@ -14,6 +14,9 @@ Se usó i18n con dos idiomas: Español (por defecto) e inglés, de la siguiente 
 - Asignación de las traducciones a cada string marcado
 - Generación de archivos .mo, usados por Django para el renderizado
 
+## Actualización Diagrama Arquitectura.
+![MVC](https://github.com/user-attachments/assets/ec60bfdb-fbb4-42e3-9e5c-a583026f8409)
+
 ## Tests unitarios
 
 Se implementaron tres tests sencillos (prueban componentes únicos de código) en la app Products, de la siguiente manera:
